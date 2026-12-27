@@ -1,30 +1,30 @@
 class MitosisRs < Formula
   desc "Mitosis component compiler written in Rust"
   homepage "https://github.com/teamgroove/mitosis-rs"
-  version "0.0.3"
+  version "0.0.4"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/teamgroove/mitosis-rs/releases/download/v#{version}/mitosis-rs-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "06b62a12f5c05c7afe4f09f3cdac913c463b0686a9b64feb99e85324e935413e"
+      sha256 "c66f2da842ab410988125eb78de2c79b873a1eabb7a2411c6a463a7eebb13a29"
     end
 
     on_intel do
       url "https://github.com/teamgroove/mitosis-rs/releases/download/v#{version}/mitosis-rs-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "88871bac97892624215dc6d71b5e771622ab71f272a8507ea19848bcaa57ee6f"
+      sha256 "24a393e4cca32561ffe8403047e2a82a11d5202434e2db65f5305b69612e1b88"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/teamgroove/mitosis-rs/releases/download/v#{version}/mitosis-rs-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c3c8c5280f8b270b65914cfa84d79c17f919dc389fdd1fd370f4b427e1de9355"
+      sha256 "617f36c775cfdc1d84635103fe4367ac9459d1cc60ea95bb8175fdd1c75f1307"
     end
 
     on_intel do
       url "https://github.com/teamgroove/mitosis-rs/releases/download/v#{version}/mitosis-rs-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "eff5da6080332afef87be503ff417c7bf707dc31a52f148599c213be9c0e1216"
+      sha256 "ee83e6e7156fa7d4f1d28ee6721b99e57e605379da01c0e391c93457d97b5a8a"
     end
   end
 
